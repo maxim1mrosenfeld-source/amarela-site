@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Амарела — будівництво, ремонт і оренда торгових приміщень</title>
+<meta name="description" content="ТОВ «Амарела» — будівництво та ремонт під ключ, оренда торгових і комерційних приміщень. Київ та Чернігівська область. Телефон: +38 (097) 446-81-95.">
+<link rel="canonical" href="https://amarela.com.ua/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="Амарела">
+<meta property="og:title" content="Амарела — будівництво, ремонт і оренда торгових приміщень">
+<meta property="og:description" content="Будуємо та ремонтуємо під ключ, здаємо в оренду торгові приміщення. Київ та Чернігівська область. +38 (097) 446-81-95">
+<meta property="og:url" content="https://amarela.com.ua/">
+<meta property="og:image" content="https://amarela.com.ua/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191714">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --surface:#fffdf9; --ink:#1d1b18; --muted:#6b655c; --line:#e3ddd2;
+  --accent:#c4582b; --accent-ink:#fff; --dark:#191714; --dark-2:#24211d;
+  --radius:18px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,44px);font-weight:700}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:700;font-size:16px;transition:transform .15s,background .2s,box-shadow .2s;border:0;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 10px 30px -10px rgba(196,88,43,.6)}
+.btn-primary:hover{transform:translateY(-2px);background:#b04c22}
+.btn-ghost{border:1.5px solid currentColor}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+section{padding:110px 0}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(246,243,238,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header.scrolled .nav a,header.scrolled .logo{color:var(--ink)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.logo{font-family:Unbounded,sans-serif;font-weight:700;font-size:19px;color:#fff;letter-spacing:.06em;display:flex;align-items:center;gap:11px;transition:color .3s}
+.logo svg{width:34px;height:34px;flex:none}
+.nav{display:flex;gap:30px;font-weight:600;font-size:15px}
+.nav a{color:rgba(255,255,255,.85);transition:color .2s}
+.nav a:hover{color:var(--accent)}
+.head-phone{font-weight:700;padding:11px 20px;font-size:15px}
+.nav a,.head-phone{white-space:nowrap}
+@media(max-width:1080px){.nav{display:none}}
+@media(max-width:560px){.head-phone span{display:none}.head-phone{padding:11px 14px}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--dark);color:#fff;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%)}
+.hero::after{content:"";position:absolute;width:620px;height:620px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(196,88,43,.35),transparent 65%);filter:blur(20px)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,72px);font-weight:700;margin-bottom:26px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.72);max-width:540px;margin-bottom:38px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:46px}
+.hero-tags span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.8)}
+.hero-visual{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden}
+.hero-visual>img{width:100%;height:100%;object-fit:cover}
+.hero-visual .cap{position:absolute;right:16px;top:16px;font-size:12px;font-weight:700;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.4);backdrop-filter:blur(6px);padding:6px 10px;border-radius:8px}
+.hero-card{position:absolute;left:-28px;bottom:36px;background:var(--surface);color:var(--ink);padding:18px 22px;border-radius:16px;box-shadow:0 20px 50px -15px rgba(0,0,0,.5);display:flex;gap:14px;align-items:center;max-width:280px}
+.hero-card .ic{width:44px;height:44px;border-radius:12px;background:#fbe9e1;color:var(--accent);display:grid;place-items:center;flex:none}
+.hero-card b{display:block;font-size:15px}
+.hero-card small{color:var(--muted);font-size:13px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{aspect-ratio:16/11}.hero-card{left:16px;bottom:16px}}
+
+/* photo placeholder — замінити на <img> коли будуть фото */
+.ph{position:relative;width:100%;height:100%;background:#2b2722;background-image:linear-gradient(135deg,#3a332b 0%,#221f1b 100%);display:grid;place-items:center;overflow:hidden}
+.ph::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:28px 28px}
+.ph svg{position:relative;opacity:.35}
+.ph .ph-label{position:absolute;top:16px;left:16px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.55);background:rgba(0,0,0,.25);padding:6px 10px;border-radius:8px}
+.ph-light{background:#e9e3d8;background-image:linear-gradient(135deg,#ece6db,#ddd5c7)}
+.ph-light::before{background-image:linear-gradient(rgba(0,0,0,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px)}
+.ph-light .ph-label{color:var(--muted);background:rgba(255,255,255,.6)}
+.ph-light svg{opacity:.25}
+
+/* services */
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:56px;flex-wrap:wrap}
+.sec-head p{max-width:440px;color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(40,30,20,.35)}
+.svc .media{aspect-ratio:16/10}
+.svc{border-top:4px solid var(--accent)}
+.svc .body{padding:32px 28px;display:flex;flex-direction:column;flex:1}
+.svc .num{font-family:Unbounded;font-size:13px;color:var(--accent);margin-bottom:10px}
+.svc h3{font-size:23px;margin-bottom:12px}
+.svc p{color:var(--muted);margin-bottom:20px}
+.svc ul{list-style:none;display:grid;gap:9px;margin-bottom:26px}
+.svc li{display:flex;gap:10px;font-size:15px;font-weight:500}
+.svc li::before{content:"";width:18px;height:18px;flex:none;margin-top:3px;border-radius:50%;background:#fbe9e1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c4582b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat}
+.svc .more{margin-top:auto;font-weight:700;color:var(--accent);display:inline-flex;gap:8px;align-items:center}
+.svc .more:hover{gap:12px}
+@media(max-width:980px){.services{grid-template-columns:1fr;max-width:620px}}
+
+/* scope strip */
+.scope{background:var(--dark);color:#fff}
+.scope-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.scope p.sub{color:rgba(255,255,255,.65);margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips span{padding:13px 20px;border-radius:14px;background:var(--dark-2);border:1px solid rgba(255,255,255,.08);font-weight:600;font-size:15px}
+@media(max-width:900px){.scope-grid{grid-template-columns:1fr;gap:36px}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:s}
+.step{position:relative;padding:28px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:Unbounded;font-weight:700;font-size:30px;color:var(--accent);display:block;margin-bottom:18px}
+.step h3{font-size:17px;margin-bottom:8px}
+.step p{font-size:15px;color:var(--muted)}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* projects */
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj{display:flex;flex-direction:column}
+.proj-media{position:relative;aspect-ratio:4/5;border-radius:var(--radius);margin-bottom:22px}
+.proj-media>img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius)}
+.proj-media .tag{position:absolute;left:14px;top:14px;background:rgba(25,23,20,.78);backdrop-filter:blur(6px);color:#fff;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px}
+.proj-media .tag.live{background:var(--accent)}
+.proj-media .inset{position:absolute;right:-10px;bottom:-14px;width:42%;aspect-ratio:1;height:auto;object-fit:cover;border-radius:14px;border:4px solid var(--bg);box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+.proj .city{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.proj h3{font-size:21px;margin-bottom:8px}
+.proj p{color:var(--muted);font-size:15px}
+@media(max-width:980px){.proj-grid{grid-template-columns:1fr;max-width:520px;gap:44px}.proj-media{aspect-ratio:4/3}.proj-media .inset{right:10px;width:34%}}
+
+/* rent */
+.rent{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.rent .media{min-height:420px;position:relative}
+.rent .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rent .body{padding:60px}
+.rent p{color:var(--muted);margin:18px 0 28px}
+.rent ul{list-style:none;display:grid;gap:14px;margin-bottom:34px}
+.rent li{padding-left:28px;position:relative;font-weight:500}
+.rent li::before{content:"";position:absolute;left:0;top:10px;width:14px;height:2px;background:var(--accent)}
+@media(max-width:900px){.rent{grid-template-columns:1fr}.rent .media{min-height:260px}.rent .body{padding:36px 26px}}
+
+/* contact */
+.contact{background:var(--dark);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.contact .lead{color:rgba(255,255,255,.7);margin:20px 0 36px;max-width:460px}
+.c-list{display:grid;gap:14px}
+.c-item{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:16px;background:var(--dark-2);border:1px solid rgba(255,255,255,.07);transition:border-color .2s}
+a.c-item:hover{border-color:var(--accent)}
+.c-item .ic{width:46px;height:46px;border-radius:12px;background:rgba(196,88,43,.15);color:var(--accent);display:grid;place-items:center;flex:none}
+.c-item small{display:block;color:rgba(255,255,255,.5);font-size:13px}
+.c-item b{font-size:17px}
+form{background:var(--surface);color:var(--ink);border-radius:24px;padding:40px}
+form h3{font-size:24px;margin-bottom:8px}
+form .hint{color:var(--muted);font-size:15px;margin-bottom:26px}
+.field{display:grid;gap:7px;margin-bottom:16px}
+.field label{font-size:14px;font-weight:700}
+.field input,.field select,.field textarea{font:inherit;font-size:16px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent)}
+.field textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;margin-top:6px}
+form .note{font-size:13px;color:var(--muted);margin-top:14px;text-align:center}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}form{padding:28px 22px}}
+
+footer{background:#121110;color:rgba(255,255,255,.55);padding:50px 0 40px;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.foot b{color:#fff}
+.req{display:grid;gap:4px}
+
+/* mobile call bar */
+.callbar{display:none}
+@media(max-width:700px){
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
+  .callbar a{flex:1;justify-content:center;padding:15px}
+  body{padding-bottom:80px}
+  .foot .req{text-align:left!important}
+  section{padding:80px 0}
+}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="logo" viewBox="0 0 48 48"><path fill="currentColor" d="M19.5 4h9L47 44H37L24 16.5 11 44H1z"/><path fill="#c4582b" d="M19 34a5 5 0 0 1 10 0V44H19z"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2a8.4 8.4 0 1 1 16.1-4.3z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-crane" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="2"><path d="M14 58V10h4v48M10 58h20M18 12h38M18 18l10-6M56 12v14M52 26h8v6h-8zM14 10l4-4 4 4"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap nav-row">
+    <a href="#top" class="logo" aria-label="Амарела"><svg><use href="#logo"/></svg>АМАРЕЛА</a>
+    <nav class="nav">
+      <a href="#services">Послуги</a>
+      <a href="#process">Як працюємо</a>
+      <a href="#projects">Об'єкти</a>
+      <a href="#rent">Оренда</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+    <a href="tel:+380974468195" class="btn btn-primary head-phone"><svg width="18" height="18"><use href="#i-phone"/></svg><span>+38 (097) 446-81-95</span></a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Будівельна компанія · Київ та Чернігівщина</span>
+      <h1>Будуємо, ремонтуємо <em>і здаємо</em> в оренду</h1>
+      <p class="lead">ТОВ «Амарела» будує та ремонтує під ключ і здає в оренду торгові приміщення. Один підрядник — від котловану до відкриття магазину.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary">Отримати консультацію <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+        <a href="tel:+380974468195" class="btn btn-ghost">Подзвонити</a>
+      </div>
+      <div class="hero-tags">
+        <span>Комерційна нерухомість</span><span>Торгові приміщення</span><span>Ремонт під ключ</span><span>Оренда</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="img/hero.jpg" alt="Комерційна будівля в Ніжині" fetchpriority="high">
+      <span class="cap">Ніжин</span>
+      <a href="#projects" class="hero-card">
+        <div class="ic"><svg width="22" height="22"><use href="#i-house"/></svg></div>
+        <div><b>Наші об'єкти</b><small>Козелець · Варва · Ніжин</small></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Послуги</span><h2>Три напрями —<br>одна команда</h2></div>
+      <p>Беремо на себе весь цикл робіт, щоб вам не доводилося шукати і координувати окремих підрядників.</p>
+    </div>
+    <div class="services">
+      <article class="svc reveal">
+        <div class="body">
+          <span class="num">01</span>
+          <h3>Будівництво під ключ</h3>
+          <p>Житлові та нежитлові будівлі — від підготовки ділянки до готового об'єкта.</p>
+          <ul><li>Знесення та підготовка майданчика</li><li>Фундамент, коробка, покрівля</li><li>Електрика, водопровід, опалення</li><li>Фасад і внутрішнє оздоблення</li></ul>
+          <a href="#contact" class="more" data-service="Будівництво під ключ">Обговорити об'єкт <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="body">
+          <span class="num">02</span>
+          <h3>Ремонт</h3>
+          <p>Квартири, будинки, офіси та комерційні приміщення — капітальний і косметичний ремонт.</p>
+          <ul><li>Штукатурні та малярні роботи</li><li>Підлога, плитка, облицювання</li><li>Заміна електрики та сантехніки</li><li>Двері, вікна, столярні вироби</li></ul>
+          <a href="#contact" class="more" data-service="Ремонт">Розрахувати ремонт <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="body">
+          <span class="num">03</span>
+          <h3>Оренда нерухомості</h3>
+          <p>Здаємо в оренду торгові та комерційні приміщення і займаємося їх обслуговуванням.</p>
+          <ul><li>Торгові площі для мереж і місцевого бізнесу</li><li>Прозорий договір оренди</li><li>Управління та обслуговування об'єкта</li></ul>
+          <a href="#rent" class="more">Детальніше про оренду <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="scope">
+  <div class="wrap scope-grid">
+    <div class="reveal">
+      <span class="eyebrow">Що виконуємо</span>
+      <h2>Усі роботи — власними силами</h2>
+      <p class="sub">Повний перелік будівельних і оздоблювальних робіт, щоб об'єкт не простоював між підрядниками.</p>
+    </div>
+    <div class="chips reveal">
+      <span>Організація будівництва</span><span>Знесення</span><span>Підготовка майданчика</span><span>Розвідувальне буріння</span><span>Електромонтаж</span><span>Водопровід та опалення</span><span>Кондиціонування</span><span>Штукатурні роботи</span><span>Столярні вироби</span><span>Підлога та облицювання</span><span>Малярні роботи та скління</span><span>Покрівля</span><span>Оздоблювальні роботи</span>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Як працюємо</span><h2>Від заявки до ключів</h2></div>
+      <p>Зрозумілий порядок роботи: ви знаєте, що відбувається на кожному етапі.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Заявка</h3><p>Телефонуєте або залишаєте заявку — обговорюємо задачу.</p></div>
+      <div class="step reveal"><h3>Огляд об'єкта</h3><p>Виїжджаємо, робимо заміри, уточнюємо побажання.</p></div>
+      <div class="step reveal"><h3>Кошторис</h3><p>Готуємо розрахунок робіт і матеріалів.</p></div>
+      <div class="step reveal"><h3>Договір</h3><p>Фіксуємо обсяг, вартість і терміни в договорі.</p></div>
+      <div class="step reveal"><h3>Роботи та здача</h3><p>Виконуємо роботи й передаємо готовий об'єкт.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Об'єкти</span><h2>Наші об'єкти</h2></div>
+      <p>Будуємо, ремонтуємо і здаємо в оренду торгові приміщення в Чернігівській області.</p>
+    </div>
+    <div class="proj-grid">
+      <article class="proj reveal">
+        <div class="proj-media">
+          <img src="img/kozelets-1.jpg" alt="Торгова будівля в Козельці, вул. Франка, 12" loading="lazy">
+          <span class="tag">Оренда</span>
+          <img class="inset" src="img/kozelets-2.jpg" alt="Торговий зал у будівлі в Козельці" loading="lazy">
+        </div>
+        <span class="city">Козелець · вул. Франка, 12</span>
+        <h3>Торгова будівля</h3>
+        <p>Двоповерхова будівля, в якій працюють кілька магазинів.</p>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-media">
+          <img src="img/varva-1.jpg" alt="Будівництво торгового приміщення у Варві" loading="lazy">
+          <span class="tag live">Будується</span>
+          <img class="inset" src="img/varva-2.jpg" alt="Стіни з газоблоку, об'єкт у Варві" loading="lazy">
+        </div>
+        <span class="city">Варва</span>
+        <h3>Торгове приміщення під мережу</h3>
+        <p>Зводимо будівлю з газоблоку під мережевий магазин.</p>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-media">
+          <img src="img/nizhyn-1.jpg" alt="Комерційна будівля в Ніжині" loading="lazy">
+          <span class="tag">Комерційне приміщення</span>
+          <img class="inset" src="img/hero.jpg" alt="Меблевий салон у Ніжині" loading="lazy">
+        </div>
+        <span class="city">Ніжин</span>
+        <h3>Комерційна будівля</h3>
+        <p>Будівля, в якій працює меблевий салон.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="rent" style="padding-top:0">
+  <div class="wrap">
+    <div class="rent reveal">
+      <div class="media"><img src="img/rent.jpg" alt="Фасад торгової будівлі з магазинами-орендарями" loading="lazy"></div>
+      <div class="body">
+        <span class="eyebrow">Оренда</span>
+        <h2>Торгові приміщення в оренду</h2>
+        <p>Здаємо в оренду торгові та комерційні площі в Чернігівській області — для мереж і місцевого бізнесу. Зателефонуйте, щоб дізнатися про вільні приміщення та умови.</p>
+        <ul><li>Актуальні вільні приміщення — за телефоном</li><li>Офіційний договір з ТОВ</li><li>Обслуговування та управління об'єктом</li></ul>
+        <a href="#contact" class="btn btn-primary" data-service="Оренда">Запитати про вільні об'єкти <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Контакти</span>
+      <h2>Розкажіть про ваш об'єкт</h2>
+      <p class="lead">Зателефонуйте або напишіть — обговоримо задачу, терміни та вартість.</p>
+      <div class="c-list">
+        <a class="c-item" href="tel:+380974468195"><span class="ic"><svg width="22" height="22"><use href="#i-phone"/></svg></span><span><small>Телефон</small><b>+38 (097) 446-81-95</b></span></a>
+        <a class="c-item" href="viber://chat?number=%2B380974468195"><span class="ic"><svg width="22" height="22"><use href="#i-chat"/></svg></span><span><small>Viber</small><b>Написати у Viber</b></span></a>
+        <a class="c-item" href="https://wa.me/380974468195" target="_blank" rel="noopener"><span class="ic"><svg width="22" height="22"><use href="#i-chat"/></svg></span><span><small>WhatsApp</small><b>Написати у WhatsApp</b></span></a>
+        <a class="c-item" href="https://maps.google.com/?q=Київ,+вул.+Центральна,+21-А" target="_blank" rel="noopener"><span class="ic"><svg width="22" height="22"><use href="#i-pin"/></svg></span><span><small>Адреса</small><b>Київ, вул. Центральна, 21-А, офіс 112</b></span></a>
+      </div>
+    </div>
+    <form id="lead" class="reveal" novalidate>
+      <h3>Залишити заявку</h3>
+      <p class="hint">Заповніть форму — повідомлення відкриється у WhatsApp, залишиться лише натиснути «Надіслати».</p>
+      <div class="field"><label for="f-name">Ім'я</label><input id="f-name" name="name" autocomplete="name" placeholder="Як до вас звертатися" required></div>
+      <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+380" required></div>
+      <div class="field"><label for="f-service">Послуга</label>
+        <select id="f-service" name="service"><option>Будівництво під ключ</option><option>Ремонт</option><option>Оренда</option><option>Інше</option></select>
+      </div>
+      <div class="field"><label for="f-msg">Коротко про об'єкт</label><textarea id="f-msg" name="msg" placeholder="Тип об'єкта, площа, адреса, бажані терміни"></textarea></div>
+      <button class="btn btn-primary" type="submit">Надіслати заявку <svg width="18" height="18"><use href="#i-arrow"/></svg></button>
+      <p class="note">Або просто зателефонуйте: <a href="tel:+380974468195"><b>+38 (097) 446-81-95</b></a></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="req">
+      <span class="logo" style="font-size:17px;margin-bottom:8px"><svg style="width:28px;height:28px"><use href="#logo"/></svg>АМАРЕЛА</span>
+      <b>ТОВ «Амарела»</b>
+      <span>Код ЄДРПОУ 44934758</span>
+      <span>02132, м. Київ, вул. Центральна, 21-А, офіс 112</span>
+    </div>
+    <div class="req" style="text-align:right">
+      <a href="tel:+380974468195"><b>+38 (097) 446-81-95</b></a>
+      <span>© <span id="y"></span> Амарела. Будівництво · Ремонт · Оренда</span>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+380974468195" class="btn btn-primary"><svg width="18" height="18"><use href="#i-phone"/></svg>Подзвонити</a>
+  <a href="#contact" class="btn" style="background:#fff;color:var(--ink);box-shadow:0 10px 30px -10px rgba(0,0,0,.3)">Заявка</a>
+</div>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+const header = document.querySelector('header');
+const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// кнопки послуг підставляють послугу у форму
+document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => {
+  const sel = document.getElementById('f-service');
+  [...sel.options].forEach(o => { if (o.text === a.dataset.service) sel.value = o.value; });
+}));
+
+// форма → WhatsApp (без сервера)
+document.getElementById('lead').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
+  if (!name || phone.replace(/\D/g,'').length < 9) {
+    (!name ? f.name : f.phone).focus();
+    (!name ? f.name : f.phone).style.borderColor = '#c4582b';
+    return;
+  }
+  const text = `Заявка з сайту Амарела\nІм'я: ${name}\nТелефон: ${phone}\nПослуга: ${f.service.value}` + (f.msg.value.trim() ? `\nОб'єкт: ${f.msg.value.trim()}` : '');
+  window.open('https://wa.me/380974468195?text=' + encodeURIComponent(text), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>

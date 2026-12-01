@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Знак «Амарела»: літера А = дах, двері = поперечина -->
+  <path fill="#1d1b18" d="M19.5 4h9L47 44H37L24 16.5 11 44H1z"/>
+  <path fill="#c4582b" d="M19 34a5 5 0 0 1 10 0V44H19z"/>
+</svg>
